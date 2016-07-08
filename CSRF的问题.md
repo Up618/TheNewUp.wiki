@@ -1,5 +1,7 @@
 # 难到标题不应该写在这里？
 在调用$.ajax或者使用form进行post提交的时候，你可能会遇到403 Forbidden的错误
+> HTTP Status 403 - Invalid CSRF Token 'null' was found on the request parameter '_csrf' or header 'X-CSRF-TOKEN'.   
+
 解决方法如下:
 在表单中加入<input type="hidden" name="${_csrf.parameterName}" value="${_csrf.token}"/>
 如[注册页面](https://github.com/Up618/TheNewUp/blob/master/src/main/webapp/login.ftl)
